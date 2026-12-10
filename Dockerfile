@@ -16,7 +16,7 @@ RUN /app/scripts/prepare_mozilla_ppa_direct.sh && \
 
 # ------------------------------------------------------------------------------
 # Install Firefox, BiglyBT's Java and WebKit, and tools, and clean up
-# (openjdk-25-jre-headless and webkitgtk-webdriver are what the base image's install_biglybt.sh installs at the
+# (openjdk-25-jre-headless and libwebkit2gtk-4.1-0 are what the base image's install_biglybt.sh installs at the
 # first start, which then finds them installed; 7zip-rar comes from multiverse, which the base image's apt sources
 # include)
 # APT_REFRESH: CI passes its run id, so that each CI run installs Ubuntu's and the PPA's packages as they are then,
@@ -35,6 +35,7 @@ RUN apt-get update && \
       firefox \
       iproute2 \
       iputils-ping \
+      libwebkit2gtk-4.1-0 \
       lsof \
       mktorrent \
       mtr-tiny \
@@ -45,7 +46,6 @@ RUN apt-get update && \
       socat \
       tree \
       unzip \
-      webkitgtk-webdriver \
       wget \
       xz-utils \
       zip \

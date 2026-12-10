@@ -153,3 +153,5 @@ tests/biglybt.sh ghcr.io/fullaxx/ubuntu-desktop-xfce-biglybt -e VNCUSERMAP=ubunt
   its settings point at /in and /out, which would then be made inside the container, and lost with it.
   Start with the new settings and add your torrents again.
 - VNCUSER/VNCUID were replaced by VNCUSERMAP: [Non-root users](https://github.com/Fullaxx/ubuntu-desktop-xfce#non-root-users)
+- BBTJAVAVERS and BBTGUIINSTALL were replaced by BIGLYBT_JAVA_VERSION and BIGLYBT_GUI_INSTALL.
+  Java is 25 by default, the version the image has installed; below 17, BiglyBT's browser views have no WebKit.
